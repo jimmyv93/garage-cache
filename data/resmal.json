@@ -3,7 +3,7 @@
   "id": "sembo:se:adtraction:destination:472681",
   "name": "Polen",
   "brand": "Sembo",
-  "price": "930 SEK",
+  "price": "1 480 SEK",
   "oldPrice": "",
   "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=242443.jpg",
   "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A472681&fid=3411&url=https://www.sembo.se/resmal/polen?airport=ARN&affiliate-id=70300"
@@ -12,7 +12,7 @@
   "id": "sembo:se:adtraction:destination:473362",
   "name": "Gdansk",
   "brand": "Sembo",
-  "price": "952 SEK",
+  "price": "1 507 SEK",
   "oldPrice": "",
   "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=173322.jpg",
   "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A473362&fid=3411&url=https://www.sembo.se/resmal/gdansk-pomorskie-polen?airport=ARN&affiliate-id=70300"
@@ -21,37 +21,10 @@
   "id": "sembo:se:adtraction:destination:473082",
   "name": "Kolobrzeg",
   "brand": "Sembo",
-  "price": "1 638 SEK",
+  "price": "1 637 SEK",
   "oldPrice": "",
   "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=168573.jpg",
   "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A473082&fid=3411&url=https://www.sembo.se/resmal/kolobrzeg-zachodnio-pomorskie-polen?airport=NYO&affiliate-id=70300"
- },
- {
-  "id": "sembo:se:adtraction:destination:436201",
-  "name": "Milano",
-  "brand": "Sembo",
-  "price": "1 715 SEK",
-  "oldPrice": "",
-  "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=240985.jpg",
-  "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A436201&fid=3411&url=https://www.sembo.se/resmal/milano-italien?airport=ARN&affiliate-id=70300"
- },
- {
-  "id": "sembo:se:adtraction:destination:473925",
-  "name": "Kraków",
-  "brand": "Sembo",
-  "price": "1 755 SEK",
-  "oldPrice": "",
-  "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=240984.jpg",
-  "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A473925&fid=3411&url=https://www.sembo.se/resmal/krakow-polen?airport=ARN&affiliate-id=70300"
- },
- {
-  "id": "sembo:se:adtraction:destination:467392",
-  "name": "Oslo",
-  "brand": "Sembo",
-  "price": "1 887 SEK",
-  "oldPrice": "",
-  "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=185138.jpg",
-  "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A467392&fid=3411&url=https://www.sembo.se/resmal/oslo-norska-stader-norge?airport=ARN&affiliate-id=70300"
  },
  {
   "id": "sembo:se:adtraction:destination:357354",
@@ -63,22 +36,13 @@
   "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A357354&fid=3411&url=https://www.sembo.se/resmal/kopenhamn-storstad-danmark?airport=ARN&affiliate-id=70300"
  },
  {
-  "id": "sembo:se:adtraction:destination:539678",
-  "name": "England",
+  "id": "sembo:se:adtraction:destination:467392",
+  "name": "Oslo",
   "brand": "Sembo",
-  "price": "2 051 SEK",
+  "price": "2 089 SEK",
   "oldPrice": "",
-  "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=239170.jpg",
-  "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A539678&fid=3411&url=https://www.sembo.se/resmal/england-storbritannien?airport=VST&affiliate-id=70300"
- },
- {
-  "id": "sembo:se:adtraction:destination:541038",
-  "name": "London",
-  "brand": "Sembo",
-  "price": "2 085 SEK",
-  "oldPrice": "",
-  "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=236299.jpg",
-  "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A541038&fid=3411&url=https://www.sembo.se/resmal/london-england-storbritannien?airport=VST&affiliate-id=70300"
+  "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=185138.jpg",
+  "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A467392&fid=3411&url=https://www.sembo.se/resmal/oslo-norska-stader-norge?airport=ARN&affiliate-id=70300"
  },
  {
   "id": "sembo:se:adtraction:destination:439122",
@@ -90,21 +54,57 @@
   "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A439122&fid=3411&url=https://www.sembo.se/resmal/italienska-alperna-italien?airport=ARN&affiliate-id=70300"
  },
  {
-  "id": "sembo:se:adtraction:destination:310627",
-  "name": "Wien",
+  "id": "sembo:se:adtraction:destination:361216",
+  "name": "Paris (med närområde)",
   "brand": "Sembo",
-  "price": "2 164 SEK",
+  "price": "2 415 SEK",
   "oldPrice": "",
-  "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=9821.jpg",
-  "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A310627&fid=3411&url=https://www.sembo.se/resmal/wien-storstad-osterrike?airport=ARN&affiliate-id=70300"
+  "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=236364.jpg",
+  "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A361216&fid=3411&url=https://www.sembo.se/resmal/paris-med-naromrade-frankrike?airport=ARN&affiliate-id=70300"
  },
  {
-  "id": "sembo:se:adtraction:destination:515569",
-  "name": "Barcelona",
+  "id": "sembo:se:adtraction:destination:537231",
+  "name": "Turkiet",
   "brand": "Sembo",
-  "price": "2 454 SEK",
+  "price": "2 537 SEK",
   "oldPrice": "",
-  "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=242423.jpg",
-  "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A515569&fid=3411&url=https://www.sembo.se/resmal/barcelona-storstader-spanien?airport=ARN&affiliate-id=70300"
+  "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=237953.jpg",
+  "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A537231&fid=3411&url=https://www.sembo.se/resmal/turkiet?airport=ARN&affiliate-id=70300"
+ },
+ {
+  "id": "sembo:se:adtraction:destination:537307",
+  "name": "Turkiska rivieran",
+  "brand": "Sembo",
+  "price": "2 537 SEK",
+  "oldPrice": "",
+  "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=119153.jpg",
+  "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A537307&fid=3411&url=https://www.sembo.se/resmal/turkiska-rivieran-turkiet?airport=ARN&affiliate-id=70300"
+ },
+ {
+  "id": "sembo:se:adtraction:destination:537833",
+  "name": "Alanya",
+  "brand": "Sembo",
+  "price": "2 537 SEK",
+  "oldPrice": "",
+  "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=236429.jpg",
+  "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A537833&fid=3411&url=https://www.sembo.se/resmal/alanya-medelhavskusten-turkiet?airport=ARN&affiliate-id=70300"
+ },
+ {
+  "id": "sembo:se:adtraction:destination:348700",
+  "name": "Sibenik",
+  "brand": "Sembo",
+  "price": "2 555 SEK",
+  "oldPrice": "",
+  "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=236396.jpg",
+  "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A348700&fid=3411&url=https://www.sembo.se/resmal/sibenik-kroatien?airport=ARN&affiliate-id=70300"
+ },
+ {
+  "id": "sembo:se:adtraction:destination:606062",
+  "name": "Götaland",
+  "brand": "Sembo",
+  "price": "2 568 SEK",
+  "oldPrice": "",
+  "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=238080.jpg",
+  "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A606062&fid=3411&url=https://www.sembo.se/resmal/gotaland-sverige?airport=ARN&affiliate-id=70300"
  }
 ]
