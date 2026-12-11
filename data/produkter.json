@@ -32,7 +32,7 @@
   "brand": "go-e",
   "price": "4 990 SEK",
   "oldPrice": "",
-  "image": "https://evify2.s3.amazonaws.com/static/assets/img/tibber/produkter/goe-gemini-flex-tibber-laddbox.png",
+  "image": "https://evify2-media.s3.amazonaws.com/static/dj52/assets/img/tibber/produkter/goe-gemini-flex-tibber-laddbox.png",
   "url": "https://do.evify.se/t/t?a=1785427541&as=2096235863&t=2&tk=1&cupa_sku=T2005&fid=1509&url=https://www.evify.se/laddbox/tibber/?p=5"
  },
  {
@@ -41,7 +41,7 @@
   "brand": "Charge Amps",
   "price": "4 990 SEK",
   "oldPrice": "",
-  "image": "https://evify2.s3.amazonaws.com/static/assets/img/tibber/produkter/charge-amps-luna-tibber-laddbox.png",
+  "image": "https://evify2-media.s3.amazonaws.com/static/dj52/assets/img/tibber/produkter/charge-amps-luna-tibber-laddbox.png",
   "url": "https://do.evify.se/t/t?a=1785427541&as=2096235863&t=2&tk=1&cupa_sku=T2007&fid=1509&url=https://www.evify.se/produkter/charge-amps-luna/?p=1"
  },
  {
@@ -86,7 +86,7 @@
   "brand": "Easee",
   "price": "5 990 SEK",
   "oldPrice": "",
-  "image": "https://evify2.s3.amazonaws.com/static/assets/img/tibber/produkter/easee-charge-max-tibber-laddbox.png",
+  "image": "https://evify2-media.s3.amazonaws.com/static/dj52/assets/img/tibber/produkter/easee-charge-max-tibber-laddbox.png",
   "url": "https://do.evify.se/t/t?a=1785427541&as=2096235863&t=2&tk=1&cupa_sku=T2002&fid=1509&url=https://www.evify.se/laddbox/tibber/?p=2"
  },
  {
@@ -95,7 +95,7 @@
   "brand": "Zaptec",
   "price": "5 990 SEK",
   "oldPrice": "",
-  "image": "https://evify2.s3.amazonaws.com/static/assets/img/tibber/produkter/zaptec-go-2-tibber-laddbox.png",
+  "image": "https://evify2-media.s3.amazonaws.com/static/dj52/assets/img/tibber/produkter/zaptec-go-2-tibber-laddbox.png",
   "url": "https://do.evify.se/t/t?a=1785427541&as=2096235863&t=2&tk=1&cupa_sku=T2004&fid=1509&url=https://www.evify.se/laddbox/tibber/?p=4"
  }
 ]
