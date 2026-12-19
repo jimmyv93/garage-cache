@@ -1,5 +1,14 @@
 [
  {
+  "id": "sembo:se:adtraction:destination:541038",
+  "name": "London",
+  "brand": "Sembo",
+  "price": "612 SEK",
+  "oldPrice": "",
+  "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=236299.jpg",
+  "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A541038&fid=3411&url=https://www.sembo.se/resmal/london-england-storbritannien?airport=ARN&affiliate-id=70300"
+ },
+ {
   "id": "sembo:se:adtraction:destination:539678",
   "name": "England",
   "brand": "Sembo",
@@ -7,15 +16,6 @@
   "oldPrice": "",
   "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=239170.jpg",
   "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A539678&fid=3411&url=https://www.sembo.se/resmal/england-storbritannien?airport=ARN&affiliate-id=70300"
- },
- {
-  "id": "sembo:se:adtraction:destination:541038",
-  "name": "London",
-  "brand": "Sembo",
-  "price": "614 SEK",
-  "oldPrice": "",
-  "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=236299.jpg",
-  "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A541038&fid=3411&url=https://www.sembo.se/resmal/london-england-storbritannien?airport=ARN&affiliate-id=70300"
  },
  {
   "id": "sembo:se:adtraction:destination:472681",
@@ -30,7 +30,7 @@
   "id": "sembo:se:adtraction:destination:473362",
   "name": "Gdansk",
   "brand": "Sembo",
-  "price": "850 SEK",
+  "price": "860 SEK",
   "oldPrice": "",
   "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=173322.jpg",
   "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A473362&fid=3411&url=https://www.sembo.se/resmal/gdansk-pomorskie-polen?airport=ARN&affiliate-id=70300"
@@ -39,7 +39,7 @@
   "id": "sembo:se:adtraction:destination:473925",
   "name": "Kraków",
   "brand": "Sembo",
-  "price": "904 SEK",
+  "price": "902 SEK",
   "oldPrice": "",
   "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=240984.jpg",
   "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A473925&fid=3411&url=https://www.sembo.se/resmal/krakow-polen?airport=ARN&affiliate-id=70300"
@@ -48,7 +48,7 @@
   "id": "sembo:se:adtraction:destination:515569",
   "name": "Barcelona",
   "brand": "Sembo",
-  "price": "1 049 SEK",
+  "price": "1 030 SEK",
   "oldPrice": "",
   "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=242423.jpg",
   "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A515569&fid=3411&url=https://www.sembo.se/resmal/barcelona-storstader-spanien?airport=ARN&affiliate-id=70300"
@@ -81,22 +81,22 @@
   "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A473082&fid=3411&url=https://www.sembo.se/resmal/kolobrzeg-zachodnio-pomorskie-polen?airport=NYO&affiliate-id=70300"
  },
  {
-  "id": "sembo:se:adtraction:destination:399065",
-  "name": "Berlin",
-  "brand": "Sembo",
-  "price": "1 539 SEK",
-  "oldPrice": "",
-  "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=239364.jpg",
-  "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A399065&fid=3411&url=https://www.sembo.se/resmal/berlin-berlin-bundesland-tyskland?airport=ARN&affiliate-id=70300"
- },
- {
   "id": "sembo:se:adtraction:destination:357354",
   "name": "Köpenhamn",
   "brand": "Sembo",
-  "price": "1 544 SEK",
+  "price": "1 436 SEK",
   "oldPrice": "",
   "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=239272.jpg",
   "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A357354&fid=3411&url=https://www.sembo.se/resmal/kopenhamn-storstad-danmark?airport=ARN&affiliate-id=70300"
+ },
+ {
+  "id": "sembo:se:adtraction:destination:399065",
+  "name": "Berlin",
+  "brand": "Sembo",
+  "price": "1 593 SEK",
+  "oldPrice": "",
+  "image": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=239364.jpg",
+  "url": "https://do.sembo.se/t/t?a=1969219401&as=2096235863&t=2&tk=1&cupa_sku=sembo%3Ase%3Aadtraction%3Adestination%3A399065&fid=3411&url=https://www.sembo.se/resmal/berlin-berlin-bundesland-tyskland?airport=ARN&affiliate-id=70300"
  },
  {
   "id": "sembo:se:adtraction:destination:361216",
